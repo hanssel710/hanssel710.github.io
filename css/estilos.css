@@ -1,0 +1,109 @@
+/* =========================================
+   Estilos de mi página de fútbol ⚽
+   Todo el CSS va acá, no en el HTML.
+   ========================================= */
+
+/* Título principal (antes estaba con style="..." en el HTML) */
+.titulo-principal {
+  color: rgb(0, 0, 255);
+}
+
+/* Las cajas con class="tarjeta" */
+.tarjeta {
+  background-color: white;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 15px;
+  border-left: 8px solid rgb(20, 90, 40);
+}
+
+h2 {
+  color: rgb(218, 173, 115);
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+ul{ 
+    color:rgb(110, 159, 60);
+}
+
+ol{
+    color:rgb(112, 165, 60);
+}
+
+.bordes-redondeados{
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-width: 4px;
+  border-color: rgb(220, 166, 95);
+  border-style: solid;
+  border-radius: 15px;
+}
+
+.imagenes-leyendas {
+  width: 400px;
+  border-width: 5px;
+  border-color: black;
+  border-style: solid;
+}
+div{
+  background-color: rgb(225, 245, 230);
+}
+
+/* La caja que envuelve TODA la página */
+.contenedor {
+  background-color: rgb(225, 245, 230);
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+h2, h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 2px;
+}
+
+p, li {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+}
+.titulo-principal {
+  background-color: rgb(20, 90, 40);
+  color: white;
+  padding: 40px 20px;
+  border-radius: 15px;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+/* Índice como botones */
+.boton {
+  display: inline-block;
+  background-color: white;
+  color: rgb(20, 90, 40);
+  padding: 10px 15px;
+  margin: 5px;
+  border: 2px solid rgb(20, 90, 40);
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Cuando pasás el mouse por encima del botón */
+.boton:hover {
+  background-color: rgb(20, 90, 40);
+  color: white;
+}
+.foto {
+  width: 220px;
+  border: 5px solid white;
+  border-radius: 15px;
+  margin: 10px;
+}
+input[type="radio"] {
+    margin: 7px;
+}
+input[type="checkbox"] {
+    margin: 7px;
+}
